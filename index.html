@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXGRID INFRA – Engineering the Future</title>
+  <meta name="description" content="End-to-end MEP and ELV solutions for mission-critical infrastructure." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-2 d-flex align-items-center gap-2" href="index.html">
+        <span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- Added gap-4 for proper spacing between nav links -->
+        <ul class="navbar-nav ms-auto gap-4">
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="position-relative min-vh-100 d-flex align-items-center overflow-hidden pt-5">
+    <div id="hero-bg">
+      <div class="orb"></div>
+      <div class="orb"></div>
+      <div class="orb"></div>
+    </div>
+    <div id="hero-grid"></div>
+
+    <div class="container position-relative z-1 py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
+          <span class="d-inline-block px-4 py-2 rounded-pill glass text-sm fw-medium text-[#00b4d8] border border-[#00b4d8]/20 mb-4">
+            <i class="fas fa-bolt me-2"></i> Engineering the Future
+          </span>
+          <h1 class="display-3 fw-bold lh-1 mb-4">
+            Building Today,<br /><span class="gradient-text">Powering Tomorrow</span>
+          </h1>
+          <p class="lead text-white-50 mb-4">End-to-end MEP and ELV solutions for mission-critical and future-ready infrastructure.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="services.html" class="btn-primary-custom"><i class="fas fa-arrow-right me-2"></i> Explore Solutions</a>
+            <a href="contact.html" class="btn-outline-custom"><i class="fas fa-phone me-2"></i> Contact Us</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800" data-aos-delay="150">
+          <div class="row g-4">
+            <div class="col-6">
+              <div class="glass-card rounded-4 p-4 text-center">
+                <div class="counter-value display-4 fw-bold" data-target="15">0</div>
+                <p class="text-white-50 small">Projects Delivered</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-card rounded-4 p-4 text-center">
+                <div class="counter-value display-4 fw-bold" data-target="25">0</div>
+                <p class="text-white-50 small">Years of Expertise</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-card rounded-4 p-4 text-center">
+                <div class="counter-value display-4 fw-bold" data-target="10">0</div>
+                <p class="text-white-50 small">Satisfied Clients</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-card rounded-4 p-4 text-center">
+                <div class="counter-value display-4 fw-bold" data-target="5">0</div>
+                <p class="text-white-50 small">Industry Awards</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-top border-white/5 py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3">
+          <h3 class="fw-bold fs-2"><span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span></h3>
+          <p class="text-white-50 small">Engineering the future with sustainable, expert solutions.</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-semibold text-white-50">Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-white-50 text-decoration-none hover-text-cyan">Home</a></li>
+            <li><a href="about.html" class="text-white-50 text-decoration-none hover-text-cyan">About</a></li>
+            <li><a href="services.html" class="text-white-50 text-decoration-none hover-text-cyan">Services</a></li>
+            <li><a href="projects.html" class="text-white-50 text-decoration-none hover-text-cyan">Projects</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none hover-text-cyan">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-semibold text-white-50">Contact</h5>
+          <ul class="list-unstyled small text-white-50">
+            <li><i class="fas fa-phone me-2"></i> <a href="tel:+919948888626" class="text-white-50 text-decoration-none">+91 99488 88626</a></li>
+            <li><i class="fas fa-envelope me-2"></i> <a href="mailto:rreddy_kr@hotmail.com" class="text-white-50 text-decoration-none">rreddy_kr@hotmail.com</a></li>
+            <li><i class="fas fa-map-marker-alt me-2"></i> Hyderabad, Telangana, India</li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-semibold text-white-50">Follow Us</h5>
+          <div class="d-flex gap-3 fs-4">
+            <a href="#" class="text-white-50 hover-text-cyan"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-white-50 hover-text-cyan"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="text-white-50 hover-text-cyan"><i class="fab fa-youtube"></i></a>
+          </div>
+          <p class="text-white-30 small mt-3">&copy; 2026 NEXGRID INFRA. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

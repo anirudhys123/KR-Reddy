@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services – NEXGRID INFRA</title>
+  <meta name="description" content="Comprehensive MEP and ELV services – Electrical, HVAC, Cooling, BMS, AI Data Centers, and O&M support. End-to-end infrastructure solutions." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-2 d-flex align-items-center gap-2" href="index.html">
+        <span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-4">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== SERVICES HERO ===== -->
+  <section class="hero-section position-relative overflow-hidden pt-5" style="min-height: 55vh;">
+    <div id="hero-bg"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+    <div class="container position-relative z-1">
+      <div class="text-center" data-aos="fade-up">
+        <span class="d-inline-block px-4 py-2 rounded-pill glass text-sm fw-medium text-[#00b4d8] border border-[#00b4d8]/20 mb-4">
+          <i class="fas fa-cogs me-2"></i> What We Deliver
+        </span>
+        <h1 class="display-3 fw-bold lh-1 mb-4">
+          Comprehensive <span class="gradient-text">MEP & ELV</span> Solutions
+        </h1>
+        <p class="lead text-white-50 max-w-3xl mx-auto">From power distribution and cooling to smart building automation – we design, build, and maintain the critical infrastructure that powers tomorrow's world.</p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+          <a href="#services-grid" class="btn-primary-custom"><i class="fas fa-arrow-down me-2"></i> Explore Services</a>
+          <a href="#approach" class="btn-outline-custom"><i class="fas fa-road me-2"></i> Our Process</a>
+          <a href="contact.html" class="btn-outline-custom"><i class="fas fa-headset me-2"></i> Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICE STATS ===== -->
+  <section class="py-5" style="margin-top: -40px; position: relative; z-index: 2;">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3 col-6" data-aos="zoom-in">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <div class="counter-value display-4 fw-bold" data-target="10">0</div>
+            <p class="text-white-50 small">Projects Completed</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <div class="counter-value display-4 fw-bold" data-target="20">0</div>
+            <p class="text-white-50 small">Expert Team Members</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <div class="counter-value display-4 fw-bold" data-target="10">0</div>
+            <p class="text-white-50 small">Data Center Projects</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <div class="counter-value display-4 fw-bold" data-target="100">0</div>
+            <p class="text-white-50 small">% Client Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DETAILED SERVICES GRID ===== -->
+  <section id="services-grid" class="py-5 section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Our <span class="gradient-text">Expertise</span></h2>
+        <p class="text-white-50 fs-5 max-w-2xl mx-auto">End-to-end solutions across the entire MEP and ELV spectrum – designed for reliability, efficiency, and future-readiness.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Electrical Infrastructure -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="icon-wrap mb-3">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3 class="fw-bold fs-4">Electrical Infrastructure</h3>
+            <p class="text-white-50 small">Comprehensive power distribution systems designed for reliability, efficiency, and safety across all voltage levels.</p>
+            <ul class="list-unstyled small text-white-50 mt-3">
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> LV/MV/HV Power Distribution</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Lighting & Earthing Systems</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> UPS & Backup Power Solutions (up to 2MW)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Switchgear & Protection Systems</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Power Quality & Harmonic Filtering</li>
+            </ul>
+            <div class="mt-3">
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2">Critical Facilities</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Industrial</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Commercial</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. GES & Substations -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="icon-wrap mb-3">
+              <i class="fas fa-tower-broadcast"></i>
+            </div>
+            <h3 class="fw-bold fs-4">GES & Substations</h3>
+            <p class="text-white-50 small">End-to-end substation solutions – from design and engineering to commissioning and maintenance.</p>
+            <ul class="list-unstyled small text-white-50 mt-3">
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> 33kV / 11kV / 6.6kV Substations</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> GIS & AIS Switchgear (up to 220kV)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Transformer Installation (up to 100MVA)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> SCADA & Protection Automation</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Relay Coordination & Testing</li>
+            </ul>
+            <div class="mt-3">
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2">Utilities</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Industrial</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Renewable</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. HVAC & Precision Cooling -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="icon-wrap mb-3">
+              <i class="fas fa-snowflake"></i>
+            </div>
+            <h3 class="fw-bold fs-4">HVAC & Precision Cooling</h3>
+            <p class="text-white-50 small">Advanced cooling solutions for data centers, industrial facilities, and critical environments with strict temperature control.</p>
+            <ul class="list-unstyled small text-white-50 mt-3">
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Precision Air Conditioning (DX/Chilled Water)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> In-Row / In-Rack Cooling (up to 50kW/rack)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Free Cooling & Economization</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Liquid Cooling for AI/HPC Clusters</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> CFD Modeling & Optimization</li>
+            </ul>
+            <div class="mt-3">
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2">Data Centers</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Industrial</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Healthcare</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. ELV, BMS & Smart Systems -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="icon-wrap mb-3">
+              <i class="fas fa-microchip"></i>
+            </div>
+            <h3 class="fw-bold fs-4">ELV, BMS & Smart Systems</h3>
+            <p class="text-white-50 small">Integrated extra-low voltage and building management systems for intelligent, connected, and energy-efficient buildings.</p>
+            <ul class="list-unstyled small text-white-50 mt-3">
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Building Management Systems (BMS) – Niagara, Siemens, Honeywell</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Fire Alarm & Detection (Addressable)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Access Control & CCTV (IP-Based)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Energy Monitoring & Analytics</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> IoT Sensors & Smart Lighting Control</li>
+            </ul>
+            <div class="mt-3">
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2">Smart Buildings</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Commercial</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Institutional</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. AI Data Center Solutions -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="icon-wrap mb-3">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3 class="fw-bold fs-4">AI Data Center Solutions</h3>
+            <p class="text-white-50 small">Specialized design, build, and support for AI-ready, high-performance data center infrastructure – from edge to hyperscale.</p>
+            <ul class="list-unstyled small text-white-50 mt-3">
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> High-Density Power Distribution (up to 100kW/rack)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Liquid Immersion Cooling (2-phase & single-phase)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Scalable Modular Designs</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> AI Workload Optimization & Monitoring</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Colocation Readiness & Tier Certification</li>
+            </ul>
+            <div class="mt-3">
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2">AI / ML</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Hyperscale</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Edge</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. O&M & Support Services -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="icon-wrap mb-3">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3 class="fw-bold fs-4">O&M & Support Services</h3>
+            <p class="text-white-50 small">Comprehensive operation, maintenance, and support services to ensure 100% uptime and maximum asset lifecycle.</p>
+            <ul class="list-unstyled small text-white-50 mt-3">
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> 24/7 Remote Monitoring (NOC)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Predictive Maintenance using AI/ML</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Spare Parts Management & Logistics</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Emergency Response (within 2 hours)</li>
+              <li><i class="fas fa-check-circle text-[#00b4d8] me-2"></i> Energy Audits & Optimization</li>
+            </ul>
+            <div class="mt-3">
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2">Managed Services</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">SLA-Based</span>
+              <span class="badge bg-cyan-10 text-[#00b4d8] px-3 py-2 ms-1">Asset Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICE PROCESS (4-STEP) ===== -->
+  <section id="approach" class="py-5 section-padding" style="background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Our Service <span class="gradient-text">Approach</span></h2>
+        <p class="text-white-50 fs-5 max-w-2xl mx-auto">A proven, disciplined methodology that ensures quality, speed, and reliability at every stage.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-3" data-aos="flip-up">
+          <div class="glass-card rounded-4 p-4 text-center h-100">
+            <div class="bg-cyan-10 rounded-circle d-flex align-items-center justify-content-center fs-1 mx-auto mb-3" style="width: 70px; height: 70px; background: rgba(0,180,216,0.1); color:#00b4d8;">
+              <i class="fas fa-pen-fancy"></i>
+            </div>
+            <h4 class="fw-bold">1. Consult & Design</h4>
+            <p class="text-white-50 small">We collaborate with you to understand your goals, assess site conditions, and design optimal, future-ready solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="flip-up" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4 text-center h-100">
+            <div class="bg-cyan-10 rounded-circle d-flex align-items-center justify-content-center fs-1 mx-auto mb-3" style="width: 70px; height: 70px; background: rgba(0,180,216,0.1); color:#00b4d8;">
+              <i class="fas fa-hard-hat"></i>
+            </div>
+            <h4 class="fw-bold">2. Engineer & Build</h4>
+            <p class="text-white-50 small">Our expert engineering team delivers precision installation with rigorous quality control and safety protocols.</p>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="flip-up" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4 text-center h-100">
+            <div class="bg-cyan-10 rounded-circle d-flex align-items-center justify-content-center fs-1 mx-auto mb-3" style="width: 70px; height: 70px; background: rgba(0,180,216,0.1); color:#00b4d8;">
+              <i class="fas fa-clipboard-check"></i>
+            </div>
+            <h4 class="fw-bold">3. Commission & Test</h4>
+            <p class="text-white-50 small">Comprehensive testing and commissioning to ensure optimal performance, safety, and energy efficiency.</p>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="flip-up" data-aos-delay="300">
+          <div class="glass-card rounded-4 p-4 text-center h-100">
+            <div class="bg-cyan-10 rounded-circle d-flex align-items-center justify-content-center fs-1 mx-auto mb-3" style="width: 70px; height: 70px; background: rgba(0,180,216,0.1); color:#00b4d8;">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h4 class="fw-bold">4. Support & Maintain</h4>
+            <p class="text-white-50 small">24/7 support and maintenance services to keep your infrastructure running at peak efficiency and reliability.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECHNOLOGY PARTNERS ===== -->
+  <section class="py-5 section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Our <span class="gradient-text">Technology Partners</span></h2>
+        <p class="text-white-50 fs-5 max-w-2xl mx-auto">We collaborate with world-class technology leaders to deliver best-in-class solutions.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-bolt fs-1 text-[#00b4d8]"></i>
+            <p class="mt-2 small text-white-50">Schneider Electric</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="50">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-snowflake fs-1 text-[#00b4d8]"></i>
+            <p class="mt-2 small text-white-50">Stulz</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-microchip fs-1 text-[#00b4d8]"></i>
+            <p class="mt-2 small text-white-50">Siemens</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-plug fs-1 text-[#00b4d8]"></i>
+            <p class="mt-2 small text-white-50">ABB</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-server fs-1 text-[#00b4d8]"></i>
+            <p class="mt-2 small text-white-50">Vertiv</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-building fs-1 text-[#00b4d8]"></i>
+            <p class="mt-2 small text-white-50">Honeywell</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDUSTRIES WE SERVE ===== -->
+  <section class="py-5 section-padding" style="background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Industries We <span class="gradient-text">Serve</span></h2>
+        <p class="text-white-50 fs-5 max-w-2xl mx-auto">Our expertise spans across multiple sectors, delivering critical infrastructure for diverse applications.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-3 col-6" data-aos="zoom-in">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-server fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Data Centers</h5>
+            <p class="text-white-50 small">Tier III/IV facilities, cloud & colocation</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-industry fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Industrial</h5>
+            <p class="text-white-50 small">Manufacturing, process plants, warehouses</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-hospital fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Healthcare</h5>
+            <p class="text-white-50 small">Hospitals, pharma, research labs</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-building fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Commercial</h5>
+            <p class="text-white-50 small">Smart offices, retail, mixed-use</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-bolt fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Utilities</h5>
+            <p class="text-white-50 small">Power plants, renewable, grid</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="500">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-satellite fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Telecom</h5>
+            <p class="text-white-50 small">Towers, data centers, 5G infrastructure</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="600">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-graduation-cap fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Education</h5>
+            <p class="text-white-50 small">Campuses, smart classrooms, labs</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="700">
+          <div class="glass-card rounded-4 p-4 text-center">
+            <i class="fas fa-hotel fs-1 text-[#00b4d8] mb-3"></i>
+            <h5 class="fw-bold">Hospitality</h5>
+            <p class="text-white-50 small">Hotels, resorts, convention centers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CASE STUDIES / SUCCESS STORIES ===== -->
+  <section class="py-5 section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Success <span class="gradient-text">Stories</span></h2>
+        <p class="text-white-50 fs-5 max-w-2xl mx-auto">See how we've delivered value for our clients across different sectors.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-left">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <i class="fas fa-database fs-2 text-[#00b4d8]"></i>
+              <div>
+                <h5 class="fw-bold mb-0">Data Center – 10MW Expansion</h5>
+                <span class="text-white-50 small">Global cloud provider</span>
+              </div>
+            </div>
+            <p class="text-white-50 small">Designed and built a 10MW high-density data center with liquid cooling, achieving PUE of 1.15 and completing ahead of schedule.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <i class="fas fa-industry fs-2 text-[#00b4d8]"></i>
+              <div>
+                <h5 class="fw-bold mb-0">Industrial Substation – 33kV</h5>
+                <span class="text-white-50 small">Steel manufacturing plant</span>
+              </div>
+            </div>
+            <p class="text-white-50 small">Upgraded 33kV substation with advanced protection, SCADA integration, and reduced downtime by 40% through predictive maintenance.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <i class="fas fa-building fs-2 text-[#00b4d8]"></i>
+              <div>
+                <h5 class="fw-bold mb-0">Smart Office – 50K sq.ft</h5>
+                <span class="text-white-50 small">Tech campus</span>
+              </div>
+            </div>
+            <p class="text-white-50 small">Integrated BMS, ELV, and smart lighting, reducing energy consumption by 30% and earning LEED Gold certification.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ / COMMON QUESTIONS ===== -->
+  <section class="py-5 section-padding" style="background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="display-5 fw-bold">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p class="text-white-50 fs-5 max-w-2xl mx-auto">Quick answers to common questions about our services and approach.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6" data-aos="fade-up">
+          <div class="glass-card rounded-4 p-4">
+            <h5 class="fw-bold"><i class="fas fa-question-circle text-[#00b4d8] me-2"></i> What is the typical project timeline?</h5>
+            <p class="text-white-50 small mt-2">Timeline varies by scope – from 4–6 weeks for small retrofits to 12–18 months for large greenfield data centers. We provide a detailed schedule during consultation.</p>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card rounded-4 p-4">
+            <h5 class="fw-bold"><i class="fas fa-question-circle text-[#00b4d8] me-2"></i> Do you offer maintenance contracts?</h5>
+            <p class="text-white-50 small mt-2">Yes – we offer comprehensive AMC (Annual Maintenance Contracts) with tiered SLAs, including 24/7 remote monitoring and guaranteed response times.</p>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card rounded-4 p-4">
+            <h5 class="fw-bold"><i class="fas fa-question-circle text-[#00b4d8] me-2"></i> Can you work with existing infrastructure?</h5>
+            <p class="text-white-50 small mt-2">Absolutely. We specialize in retrofits, upgrades, and integration with legacy systems to extend life and improve efficiency.</p>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card rounded-4 p-4">
+            <h5 class="fw-bold"><i class="fas fa-question-circle text-[#00b4d8] me-2"></i> Do you provide design-build services?</h5>
+            <p class="text-white-50 small mt-2">Yes – we offer turnkey design-build solutions, from concept to commissioning, ensuring single-point accountability and reduced risk.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="py-5 section-padding">
+    <div class="container">
+      <div class="glass-card rounded-4 p-5 text-center max-w-4xl mx-auto" data-aos="zoom-in">
+        <h2 class="display-5 fw-bold mb-3">Ready to <span class="gradient-text">Start Your Project?</span></h2>
+        <p class="text-white-50 fs-5">Talk to our team today about your infrastructure needs. We'll provide a detailed assessment and customized solution.</p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+          <a href="contact.html" class="btn-primary-custom"><i class="fas fa-paper-plane me-2"></i> Request a Consultation</a>
+          <a href="tel:+919948888626" class="btn-outline-custom"><i class="fas fa-phone me-2"></i> +91 99488 88626</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-top border-white/5 py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3">
+          <h3 class="fw-bold fs-2"><span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span></h3>
+          <p class="text-white-50 small">Engineering the future with sustainable, expert solutions.</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-semibold text-white-50">Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-white-50 text-decoration-none hover-text-cyan">Home</a></li>
+            <li><a href="about.html" class="text-white-50 text-decoration-none hover-text-cyan">About</a></li>
+            <li><a href="services.html" class="text-white-50 text-decoration-none hover-text-cyan">Services</a></li>
+            <li><a href="projects.html" class="text-white-50 text-decoration-none hover-text-cyan">Projects</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none hover-text-cyan">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-semibold text-white-50">Contact</h5>
+          <ul class="list-unstyled small text-white-50">
+            <li><i class="fas fa-phone me-2"></i> <a href="tel:+919948888626" class="text-white-50 text-decoration-none">+91 99488 88626</a></li>
+            <li><i class="fas fa-envelope me-2"></i> <a href="mailto:rreddy_kr@hotmail.com" class="text-white-50 text-decoration-none">rreddy_kr@hotmail.com</a></li>
+            <li><i class="fas fa-map-marker-alt me-2"></i> Hyderabad, Telangana, India</li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-semibold text-white-50">Follow Us</h5>
+          <div class="d-flex gap-3 fs-4">
+            <a href="#" class="text-white-50 hover-text-cyan"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-white-50 hover-text-cyan"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="text-white-50 hover-text-cyan"><i class="fab fa-youtube"></i></a>
+          </div>
+          <p class="text-white-30 small mt-3">&copy; 2026 NEXGRID INFRA. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
