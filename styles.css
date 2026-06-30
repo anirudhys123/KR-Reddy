@@ -332,6 +332,68 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+/* ===========================
+   MODERN HAMBURGER
+=========================== */
+
+.custom-toggler{
+    width:55px;
+    height:55px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+}
+
+.custom-toggler:focus{
+    box-shadow:none;
+}
+
+.hamburger{
+    width:30px;
+    height:22px;
+    position:relative;
+}
+
+.hamburger span{
+    position:absolute;
+    left:0;
+    width:100%;
+    height:3px;
+    background:#fff;
+    border-radius:20px;
+    transition:0.4s cubic-bezier(.68,-0.55,.265,1.55);
+}
+
+.hamburger span:nth-child(1){
+    top:0;
+}
+
+.hamburger span:nth-child(2){
+    top:9px;
+}
+
+.hamburger span:nth-child(3){
+    top:18px;
+}
+
+/* Animation */
+
+.navbar-toggler[aria-expanded="true"] .hamburger span:nth-child(1){
+    transform:rotate(45deg);
+    top:9px;
+}
+
+.navbar-toggler[aria-expanded="true"] .hamburger span:nth-child(2){
+    opacity:0;
+    transform:translateX(-20px);
+}
+
+.navbar-toggler[aria-expanded="true"] .hamburger span:nth-child(3){
+    transform:rotate(-45deg);
+    top:9px;
+}
+
 /* ─── COUNTER VALUE ─── */
 .counter-value {
   font-size: 2.8rem;
