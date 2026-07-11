@@ -8,12 +8,12 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
 
   <!-- Bootstrap 5 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -26,46 +26,37 @@
 </head>
 <body>
 
-  <!-- ===== NAVBAR WITH LOGO ===== -->
-  <nav class="navbar navbar-expand-lg navbar-custom">
-    <div class="container">
-      <a class="navbar-brand fw-bold fs-2 d-flex align-items-center gap-3" href="index.html">
-        <!-- ===== LOGO ===== -->
-        <img 
-          src= "logo.png"
-          height="140" 
-          width="200"
-        />
-        <!-- ===== END LOGO ===== -->
+  <!-- ===== MODERN NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-custom" id="mainNav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="navbar-brand fw-bold fs-4 d-flex align-items-center gap-2" href="index.html">
+        <img src="logo.png" height="90" width="150" alt="NEXGRID INFRA logo" />
         <span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span>
       </a>
 
-      <!-- Custom Hamburger Toggler -->
       <button class="navbar-toggler custom-toggler border-0 shadow-none"
         type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarNav"
+        id="navToggle"
         aria-controls="navbarNav"
         aria-expanded="false"
         aria-label="Toggle navigation">
-        <span class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
+        <span class="hamburger"><span></span><span></span><span></span></span>
       </button>
 
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto gap-4">
+      <div class="navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-4 align-items-lg-center">
           <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom active" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom" href="projects.html">Projects</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+          <div class="nav-indicator d-none d-lg-block"></div>
         </ul>
+        <!-- <a class="nav-link nav-cta d-none d-lg-inline-block" href="contact.html">Get a Quote</a> -->
       </div>
     </div>
   </nav>
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
 
   <!-- ===== ABOUT HERO ===== -->
   <section id="about-hero" class="position-relative overflow-hidden section-padding-top" style="min-height: 60vh;">
@@ -163,36 +154,28 @@
       <div class="row g-4">
         <div class="col-md-6 col-lg-3" data-aos="flip-up">
           <div class="glass-card rounded-4 p-4 text-center h-100">
-            <div class="icon-wrap mx-auto mb-3">
-              <i class="fas fa-shield-alt"></i>
-            </div>
+            <div class="icon-wrap mx-auto mb-3"><i class="fas fa-shield-alt"></i></div>
             <h4 class="fw-bold">Safety First</h4>
             <p class="text-white-50 small">Zero-compromise approach to safety – protecting our people, clients, and communities.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3" data-aos="flip-up" data-aos-delay="100">
           <div class="glass-card rounded-4 p-4 text-center h-100">
-            <div class="icon-wrap mx-auto mb-3">
-              <i class="fas fa-microchip"></i>
-            </div>
+            <div class="icon-wrap mx-auto mb-3"><i class="fas fa-microchip"></i></div>
             <h4 class="fw-bold">Innovation</h4>
             <p class="text-white-50 small">Embracing cutting-edge technologies to deliver smarter, more efficient infrastructure.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3" data-aos="flip-up" data-aos-delay="200">
           <div class="glass-card rounded-4 p-4 text-center h-100">
-            <div class="icon-wrap mx-auto mb-3">
-              <i class="fas fa-leaf"></i>
-            </div>
+            <div class="icon-wrap mx-auto mb-3"><i class="fas fa-leaf"></i></div>
             <h4 class="fw-bold">Sustainability</h4>
             <p class="text-white-50 small">Designing energy-efficient solutions that reduce environmental impact.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3" data-aos="flip-up" data-aos-delay="300">
           <div class="glass-card rounded-4 p-4 text-center h-100">
-            <div class="icon-wrap mx-auto mb-3">
-              <i class="fas fa-handshake"></i>
-            </div>
+            <div class="icon-wrap mx-auto mb-3"><i class="fas fa-handshake"></i></div>
             <h4 class="fw-bold">Integrity</h4>
             <p class="text-white-50 small">Building trust through transparency, honesty, and long-term partnerships.</p>
           </div>
@@ -209,39 +192,31 @@
           <h2 class="display-5 fw-bold mb-4">Why Choose <span class="gradient-text">NEXGRID</span></h2>
           <div class="d-flex flex-column gap-3">
             <div class="glass-card rounded-4 p-4 d-flex align-items-start gap-3">
-              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]" style="background:rgba(0,180,216,0.1); min-width:48px; text-align:center;">
-                <i class="fas fa-check-circle"></i>
-              </div>
+              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]"><i class="fas fa-check-circle"></i></div>
               <div>
                 <h5 class="fw-bold">End-to-End Solutions</h5>
-                <p class="text-white-50 small mb-0">From design and engineering to installation, commissioning, and maintenance – we cover it all.</p>
+                <p class="text-white-50 small mb-0">From design to maintenance – we cover it all.</p>
               </div>
             </div>
             <div class="glass-card rounded-4 p-4 d-flex align-items-start gap-3">
-              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]" style="background:rgba(0,180,216,0.1); min-width:48px; text-align:center;">
-                <i class="fas fa-users-gear"></i>
-              </div>
+              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]"><i class="fas fa-users-gear"></i></div>
               <div>
                 <h5 class="fw-bold">Expert Team</h5>
-                <p class="text-white-50 small mb-0">200+ skilled engineers, technicians, and project managers with deep industry expertise.</p>
+                <p class="text-white-50 small mb-0">200+ skilled engineers with deep industry expertise.</p>
               </div>
             </div>
             <div class="glass-card rounded-4 p-4 d-flex align-items-start gap-3">
-              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]" style="background:rgba(0,180,216,0.1); min-width:48px; text-align:center;">
-                <i class="fas fa-certificate"></i>
-              </div>
+              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]"><i class="fas fa-certificate"></i></div>
               <div>
                 <h5 class="fw-bold">Quality & Compliance</h5>
-                <p class="text-white-50 small mb-0">ISO-certified processes, adherence to international standards, and rigorous quality checks.</p>
+                <p class="text-white-50 small mb-0">ISO-certified processes and rigorous quality checks.</p>
               </div>
             </div>
             <div class="glass-card rounded-4 p-4 d-flex align-items-start gap-3">
-              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]" style="background:rgba(0,180,216,0.1); min-width:48px; text-align:center;">
-                <i class="fas fa-clock"></i>
-              </div>
+              <div class="bg-cyan-10 rounded-circle p-2 fs-4 text-[#00b4d8]"><i class="fas fa-clock"></i></div>
               <div>
                 <h5 class="fw-bold">24/7 Support</h5>
-                <p class="text-white-50 small mb-0">Round-the-clock maintenance and support services to ensure uninterrupted operations.</p>
+                <p class="text-white-50 small mb-0">Round-the-clock maintenance and support.</p>
               </div>
             </div>
           </div>
@@ -251,19 +226,19 @@
             <h3 class="fw-bold mb-4">Our Promise</h3>
             <div class="d-flex flex-column gap-3">
               <div class="d-flex align-items-center gap-3">
-                <div class="bg-cyan-10 rounded-circle p-2" style="background:rgba(0,180,216,0.1);"><i class="fas fa-thumbs-up text-[#00b4d8]"></i></div>
+                <div class="bg-cyan-10 rounded-circle p-2"><i class="fas fa-thumbs-up text-[#00b4d8]"></i></div>
                 <span class="text-white-50">100% client satisfaction</span>
               </div>
               <div class="d-flex align-items-center gap-3">
-                <div class="bg-cyan-10 rounded-circle p-2" style="background:rgba(0,180,216,0.1);"><i class="fas fa-gem text-[#00b4d8]"></i></div>
+                <div class="bg-cyan-10 rounded-circle p-2"><i class="fas fa-gem text-[#00b4d8]"></i></div>
                 <span class="text-white-50">Premium quality materials & workmanship</span>
               </div>
               <div class="d-flex align-items-center gap-3">
-                <div class="bg-cyan-10 rounded-circle p-2" style="background:rgba(0,180,216,0.1);"><i class="fas fa-calendar-check text-[#00b4d8]"></i></div>
+                <div class="bg-cyan-10 rounded-circle p-2"><i class="fas fa-calendar-check text-[#00b4d8]"></i></div>
                 <span class="text-white-50">On-time project delivery</span>
               </div>
               <div class="d-flex align-items-center gap-3">
-                <div class="bg-cyan-10 rounded-circle p-2" style="background:rgba(0,180,216,0.1);"><i class="fas fa-shield text-[#00b4d8]"></i></div>
+                <div class="bg-cyan-10 rounded-circle p-2"><i class="fas fa-shield text-[#00b4d8]"></i></div>
                 <span class="text-white-50">5-year warranty on all installations</span>
               </div>
             </div>
@@ -283,13 +258,7 @@
       <div class="row g-4">
         <div class="col-md-3">
           <div class="d-flex align-items-center gap-3 mb-3">
-            <img 
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2300b4d8'/%3E%3Ctext x='50' y='68' font-size='48' font-family='Arial' text-anchor='middle' fill='white'%3E⚡%3C/text%3E%3C/svg%3E" 
-              alt="NEXGRID INFRA Logo" 
-              height="40" 
-              width="40"
-              class="rounded-2"
-            />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2300b4d8'/%3E%3Ctext x='50' y='68' font-size='48' font-family='Arial' text-anchor='middle' fill='white'%3E⚡%3C/text%3E%3C/svg%3E" alt="NEXGRID INFRA Logo" height="40" width="40" class="rounded-2" />
             <h3 class="fw-bold fs-2 mb-0"><span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span></h3>
           </div>
           <p class="text-white-50 small">Engineering the future with sustainable, expert solutions.</p>
@@ -325,7 +294,7 @@
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="script.js"></script>
 </body>

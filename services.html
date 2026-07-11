@@ -26,47 +26,44 @@
 </head>
 <body>
 
-  <!-- ===== NAVBAR WITH LOGO ===== -->
-  <nav class="navbar navbar-expand-lg navbar-custom">
-    <div class="container">
-      <a class="navbar-brand fw-bold fs-2 d-flex align-items-center gap-3" href="index.html">
-        <!-- ===== LOGO ===== -->
-        <img 
-          src= "logo.png"
-          height="140" 
-          width="200"
-        />
-        <!-- ===== END LOGO ===== -->
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-custom" id="mainNav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="navbar-brand fw-bold fs-4 d-flex align-items-center gap-2" href="index.html">
+         <img src="logo.png" height="90" width="150"> 
+        <!-- <span class="logo-mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span> -->
         <span class="text-white">NEXGRID</span><span class="gradient-text">INFRA</span>
       </a>
 
       <!-- Custom Hamburger Toggler -->
       <button class="navbar-toggler custom-toggler border-0 shadow-none"
         type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarNav"
+        id="navToggle"
         aria-controls="navbarNav"
         aria-expanded="false"
         aria-label="Toggle navigation">
-        <span class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
+        <span class="hamburger"><span></span><span></span><span></span></span>
       </button>
 
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto gap-4">
-          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+      <!-- Desktop & Mobile Collapsible Menu -->
+      <div class="navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-4 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link nav-link-custom active" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom" href="projects.html">Projects</a></li>
           <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+          
+          <div class="nav-indicator d-none d-lg-block"></div>
         </ul>
+       
       </div>
     </div>
   </nav>
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+  <!-- ===== END NAVBAR ===== -->
 
+  
   <!-- ===== SERVICES HERO ===== -->
   <section class="hero-section position-relative overflow-hidden pt-5" style="min-height: 55vh;">
     <div id="hero-bg"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
